@@ -18,7 +18,7 @@ from google import genai
 # ── 설정 ──
 BASE_DIR = r"D:\06. 기타"
 DIRECT_FOLDER = "볼 것"
-GEMINI_API_KEY = "AIzaSyCr6x7piW3xInaM8nI7H0OYydl9_Oip2C8"
+GEMINI_API_KEY = "AIzaSyAR3zu5on0FqdlCCrgZhuYa23cGK_3WTQI"
 STARTUP_DIR = os.path.join(
     os.environ["APPDATA"],
     r"Microsoft\Windows\Start Menu\Programs\Startup",
